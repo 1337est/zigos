@@ -1,0 +1,3 @@
+- [ ] create the git repo and document that in the PROGRESS.md file
+- [ ] create the .gititnore and document that in the PROGRESS.md file
+- [ ] Download any of the necessary packages and document that in the PROGRESS.md file
